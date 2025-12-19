@@ -204,7 +204,6 @@ console.log("  fizz:", fizz);
 console.log("  buzz:", buzz);
 console.log("  fizzbuzz:", fizzbuzz);
 
-
 /*
 Exercise 13: Retrieve the Last Array
 
@@ -219,17 +218,17 @@ Complete Exercise 13 in the space below:
 */
 
 const numArrays = [
-	[100, 5, 23],
-	[15, 21, 72, 9],
-	[45, 66],
-	[7, 81, 90]
+  [100, 5, 23],
+  [15, 21, 72, 9],
+  [45, 66],
+  [7, 81, 90],
 ];
 
-const length = numArrays.length-1;
+const length = numArrays.length - 1;
 
 const numList = numArrays[length];
 
-console.log('Exercise 13 result:', numList);
+console.log("Exercise 13 result:", numList);
 
 /*
 Exercise 14: Accessing within nested arrays
@@ -242,9 +241,9 @@ Exercise 14: Accessing within nested arrays
 Complete Exercise 14 in the space below:
 */
 
-const num = numArrays[2][1]
+const num = numArrays[2][1];
 
-console.log('Exercise 14 result:', num);
+console.log("Exercise 14 result:", num);
 
 /*
 Exercise 15: Nested array sum
@@ -259,7 +258,7 @@ Hint: Be sure to declare and initialize the total variable before the iterations
 Complete Exercise 15 in the space below:
 */
 
-let total = 0
+let total = 0;
 
 for (let nestedArray of numArrays) {
   for (let num of nestedArray) {
@@ -268,4 +267,4 @@ for (let nestedArray of numArrays) {
 }
 // Logs: 1, 2, 3
 
-console.log('Exercise 15 result:\n', total);
+console.log("Exercise 15 result:\n", total);
